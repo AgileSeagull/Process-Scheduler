@@ -1,4 +1,4 @@
-# Adaptive Priority Scheduler 
+# Adaptive Priority Scheduler  
 ### Formerly DPS-DTQ (Dynamic Process Scheduling Dynamic Time Quantum)<br>
 This repository presents an **Adaptive Priority Scheduler (DPS-DTQ)** that dynamically adjusts **priority** and **time quantum** for processes.  
 It is compared against:  
